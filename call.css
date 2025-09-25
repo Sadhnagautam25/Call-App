@@ -1,0 +1,394 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background-color: whitesmoke;
+}
+
+/* create from stylesheet */
+
+.heading {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.form-container {
+  display: none;
+  width: 460px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index:10000;
+  box-shadow: 0px 8px 20px rgb(227, 227, 227);
+  padding: 18px;
+  background-color: white;
+  border-radius: 15px;
+}
+
+.inp-display {
+  display: block;
+  width: 100%;
+  font-size: 0.9rem;
+  border: 2px solid rgb(218, 217, 217);
+  border-radius: 10px;
+  margin-top: 15px;
+  padding: 6px 15px;
+  cursor: pointer;
+}
+
+label {
+  color: rgb(75, 75, 75);
+  font-weight: 600;
+}
+
+.inp {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.radio-btns {
+  border: 2px solid gray;
+  padding: 4px 8px;
+  border-radius: 50px;
+  margin-right: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  display: flex;
+  width: 30%;
+  justify-content: start;
+  gap: 5px;
+}
+#btn-1 {
+  border-color: rgb(219, 7, 7);
+  color: rgb(219, 7, 7);
+}
+
+#btn-1:hover {
+  background-color: rgba(240, 101, 101, 0.288);
+}
+
+#Emergency {
+  accent-color: red;
+}
+
+#btn-2 {
+  border-color: orangered;
+  color: orangered;
+}
+
+#btn-2:hover {
+  background-color: rgba(255, 68, 0, 0.222);
+}
+
+#Important {
+  accent-color: orangered;
+}
+
+#btn-3 {
+  border-color: purple;
+  color: purple;
+}
+
+#btn-3:hover {
+  background-color: rgba(128, 0, 128, 0.266);
+}
+
+#Urgent {
+  accent-color: purple;
+}
+
+#btn-4 {
+  border-color: goldenrod;
+  color: goldenrod;
+}
+
+#btn-4:hover {
+  background-color: rgba(218, 165, 32, 0.301);
+  color: rgb(182, 134, 14);
+}
+
+#Rush {
+  accent-color: goldenrod;
+}
+span {
+  font-weight: 400;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+  padding: 9px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 50px;
+  color: white;
+}
+
+#submit-btn {
+  background-color: #141414;
+}
+
+#close-btn {
+  background-color: #c93b3c;
+}
+
+#close-btn:hover {
+  background-color: #982e2e;
+}
+
+.note-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.stack-cards {
+  width: 330px;
+  height: 260px;
+  position: relative;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: start;
+  flex-direction: column;
+  justify-content: space-evenly;
+  background-color: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 5px rgb(207, 207, 207);
+  border: none;
+}
+
+.card:nth-child(1) {
+  z-index: 3;
+}
+
+.card:nth-child(2) {
+  z-index: 2;
+  transform: translateY(10px) scale(0.98);
+  opacity: 0.9;
+}
+
+.card:nth-child(3) {
+  z-index: 1;
+  transform: translateY(20px) scale(0.96);
+  opacity: 0.7;
+}
+
+.profile-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: yellowgreen;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fullName {
+  font-size: 1.3rem;
+}
+
+.hometown-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.homeTownLabel {
+  font-weight: 600;
+}
+
+.booking-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.purpose {
+  font-weight: 600;
+}
+
+.card-btns {
+  display: flex;
+  justify-content: start;
+  margin-top: 10px;
+  gap: 20px;
+}
+
+.cardBtns {
+  padding: 8px 20px;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.call-btn {
+  background-color: #141414;
+}
+
+.mess-btn {
+  background-color: rgb(179, 176, 176);
+}
+
+.mess-btn:hover {
+  background-color: rgb(122, 121, 121);
+}
+
+.left-side {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.leftSideBtns {
+  background-color: white;
+  font-size: 1.2rem;
+  box-shadow: 2px 2px 5px rgb(199, 198, 198);
+  padding: 12px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#add-btn:hover {
+  background-color: rgb(219, 217, 217);
+}
+
+#up-btn:hover {
+  background-color: rgb(219, 217, 217);
+}
+
+#down-btn:hover {
+  background-color: rgb(219, 217, 217);
+}
+
+.right-side {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+}
+
+.colorCircle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#black {
+  background-color: black;
+}
+
+#pink {
+  background-color: rgb(234, 45, 251);
+}
+
+#orange {
+  background-color: orange;
+}
+
+#green {
+  background-color: rgb(1, 220, 187);
+}
+
+#white{
+  background-color: white;
+  border: 1px solid gray;
+}
+
+.message{
+  display: none;
+}
+
+.display-mess {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 400px;
+  height: 170px;
+  background-color: white;
+  box-shadow: 2px 2px 5px rgb(80, 80, 80);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.add-mess {
+  font-size: 1.2rem;
+  font-family: 'Times New Roman', Times, serif;
+
+}
+
+#mess-inp {
+  padding: 10px 15px;
+  border: none;
+  background-color: whitesmoke;
+  font-size: 0.9rem;
+  border-radius: 50px;
+}
+
+.mess-btns {
+  display: flex;
+  gap: 15px;
+}
+
+.M-btns {
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 2px 2px 5px gray;
+}
+
+#send {
+  background-color: #6a994e;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+}
+
+#cencel {
+  background-color: #bc4749;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+}

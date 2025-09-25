@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Call App</title>
+    <link rel="stylesheet" href="call.css" />
+    <script
+      src="https://kit.fontawesome.com/07e0d8fff1.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="message">
+        <div class="display-mess">
+          <h1 class="add-mess">Send Message to Alisha</h1>
+          <input id="mess-inp" type="text" placeholder="Write Message..." />
+          <div class="mess-btns">
+            <button class="M-btns" id="send">Send</button>
+            <button class="M-btns" id="cencel">Cancel</button>
+          </div>
+        </div>
+      </div>
+      <div class="form-container">
+        <h1 class="heading">New Call</h1>
+        <form action="">
+          <label for="image-URL">Image URL</label> <br />
+          <input
+            class="inp-display"
+            required
+            id="image-URL"
+            type="text"
+            placeholder="https://example.com/photo.jpg"
+          />
+          <br />
+
+          <label for="fullName">Full Name</label> <br />
+          <input
+            class="inp-display"
+            required
+            id="fullName"
+            type="text"
+            placeholder="Enter full Name"
+          />
+          <br />
+
+          <label for="homeTown">Home Town</label> <br />
+          <input
+            class="inp-display"
+            required
+            id="homeTown"
+            type="text"
+            placeholder="Enter home town"
+          />
+          <br />
+
+          <label for="purpose">Purpose</label> <br />
+          <input
+            class="inp-display"
+            required
+            id="purpose"
+            type="text"
+            placeholder="e.g., Quick appointment note"
+          />
+          <br />
+
+          <label> Category</label> <br />
+          <div class="inp">
+            <label class="radio-btns" id="btn-1">
+              <input
+                required
+                id="Emergency"
+                type="radio"
+                name="category"
+                value="Emergency"
+              />
+              <span>Emergency</span>
+            </label>
+
+            <label class="radio-btns" id="btn-2">
+              <input
+                required
+                id="Important"
+                type="radio"
+                name="category"
+                value="Important"
+              />
+              <span>Important</span>
+            </label>
+
+            <label class="radio-btns" id="btn-3">
+              <input
+                required
+                id="Urgent"
+                type="radio"
+                name="category"
+                value="Urgent"
+              />
+              <span>Urgent</span>
+            </label>
+
+            <label class="radio-btns" id="btn-4">
+              <input
+                required
+                id="Rush"
+                type="radio"
+                name="category"
+                value="No-rush"
+              />
+              <span>No Rush</span>
+            </label>
+            <br />
+          </div>
+
+          <button class="btn" id="submit-btn">Create Note</button>
+        </form>
+        <button class="btn" id="close-btn">Close</button>
+      </div>
+
+      <div class="note-container">
+        <div class="left-side">
+          <div class="leftSideBtns" id="add-btn">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <div class="leftSideBtns" id="up-btn">
+            <i class="fa-solid fa-arrow-up"></i>
+          </div>
+          <div class="leftSideBtns" id="down-btn">
+            <i class="fa-solid fa-arrow-down"></i>
+          </div>
+        </div>
+
+        <div class="stack-cards"></div>
+
+        <div class="right-side">
+          <div class="colorCircle" id="black"></div>
+          <div class="colorCircle" id="pink"></div>
+          <div class="colorCircle" id="orange"></div>
+          <div class="colorCircle" id="green"></div>
+          <div class="colorCircle" id="white"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="call.js"></script>
+  </body>
+</html>
